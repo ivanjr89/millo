@@ -9,15 +9,15 @@
         </div>
         <div>
             <h3>Visite</h3>
-            <p>Rua Milano, 120<br>Jardins, São Paulo</p>
+            <p>Av. Antônio de Paiva Cantelmo, 525<br>Centro, Francisco Beltrão - PR</p>
         </div>
         <div>
             <h3>Horários</h3>
-            <p>Segunda a sábado: 8h às 21h<br>Domingo: 9h às 18h</p>
+            <p>Segunda a sábado: 7h às 20h<br>Domingo: 9h às 12h</p>
         </div>
         <div>
             <h3>Contato</h3>
-            <p>contato@millocaffe.com.br<br>(11) 99999-9999</p>
+            <p>contato@millocaffe.com.br<br>(46) 98821-9200</p>
         </div>
     </div>
     <div class="footer-bottom">
